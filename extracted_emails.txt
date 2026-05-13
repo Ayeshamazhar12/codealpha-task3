@@ -1,0 +1,21 @@
+# Email Extraction Report
+# Extracted on: 2026-05-13 23:05:17
+# Source file: sample_data.txt
+# Total emails: 14
+# Duplicates removed: True
+--------------------------------------------------
+
+alice.johnson@email.com
+bob.wilson@email.com
+carol.davis@email.com
+contact@customer1.com
+finance@company.com
+help@support.co.uk
+hr@company.com
+info@customer2.org
+jane.smith@company.com
+john.doe@company.com
+legal@company.com
+newsletter@weekly.com
+sales@business.com
+support@company.com
